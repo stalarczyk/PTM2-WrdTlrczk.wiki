@@ -1,0 +1,4 @@
+- rolety (serwo, czujniki światła, IR, LED)
+- autonomiczny pojazd
+- żarówka + bluetooth (LED-RGB, klaskacz)
+- akcelerometr w samochodzie
