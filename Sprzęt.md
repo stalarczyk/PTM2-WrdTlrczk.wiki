@@ -6,4 +6,7 @@ Mostek H L293 <br />
 http://allegro.pl/sterownik-silnika-l293-2-x-mostek-h-dip16-i5033106768.html <br />
 
 HC-SR04 biblioteka<br />
-http://stm32f4-discovery.com/2014/08/library-30-measure-distance-hc-sr04-stm32f4xx/
+http://stm32f4-discovery.com/2014/08/library-30-measure-distance-hc-sr04-stm32f4xx/ <br />
+
+Podłączenie pinów do sterowania PWM<br />
+http://stm32f4-discovery.com/2014/09/library-33-pwm-stm32f4xx/
